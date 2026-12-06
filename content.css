@@ -1,0 +1,37 @@
+#yt-archiv-badge {
+  position: absolute;
+  z-index: 60;
+  pointer-events: none;
+  user-select: none;
+  font-family: "Arial Black", "Segoe UI", Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 1px rgba(0, 0, 0, 1);
+  transition: opacity 0.3s;
+  line-height: 1.1;
+}
+
+.yt-archiv-title {
+  font-size: clamp(14px, 2.2vw, 26px);
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  padding: 2px 6px 3px 8px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 4px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.6), inset 0 0 4px rgba(0, 0, 0, 0.4);
+}
+
+.yt-archiv-detail {
+  margin-top: 3px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: clamp(10px, 1vw, 13px);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.yt-archiv-top-left     { top: 18px;    left: 20px; }
+.yt-archiv-top-right    { top: 18px;    right: 20px; }
+.yt-archiv-bottom-left  { bottom: 70px; left: 20px; }
+.yt-archiv-bottom-right { bottom: 70px; right: 20px; }
+
+.ad-showing #yt-archiv-badge { display: none; }
