@@ -45,6 +45,7 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           cat > notes.md <<EOF
           > ⚠️ **Experimental, unofficial add-on. Use at your own risk.** Not affiliated with YouTube or Google.
+          >
           > **Experimentální, neoficiální doplněk. Na vlastní nebezpečí.** Nemá nic společného s YouTube ani Googlem.
 
           **EN:** Download \`yt-video-age-badge.zip\` below and follow the
