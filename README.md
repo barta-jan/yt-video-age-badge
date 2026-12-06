@@ -3,7 +3,7 @@
 <p align="center">
   <img src="docs/screenshot-player-v2.png" alt="Age badge in the bottom-left corner of a video player: history icon with “2016 · 10 years ago” below" width="640">
   &nbsp;
-  <img src="docs/screenshot-settings-v2.png" alt="Extension settings: language, age threshold, badge position, visibility, show year and age" width="190">
+  <img src="docs/screenshot-settings-v3.png" alt="Extension settings: language, age threshold, badge position, visibility, show year and age" width="190">
 </p>
 <p align="center"><sub>
   Illustrative mockup, not a real YouTube screenshot. / Ilustrační náhled, nejde o skutečný snímek z YouTube.

@@ -5,7 +5,8 @@
   <title>Video Age Badge – settings</title>
   <style>
     body { font-family: "Segoe UI", Arial, sans-serif; width: 280px; padding: 14px; margin: 0; color: #222; }
-    h1 { font-size: 16px; margin: 0 0 12px; }
+    h1 { font-size: 16px; margin: 0 0 12px; display: flex; align-items: center; gap: 6px; }
+    h1 img { width: 32px; height: 32px; margin-left: -3px; }
     label { display: block; margin: 10px 0 4px; font-size: 13px; font-weight: 600; }
     input[type=number], select { width: 100%; padding: 5px; box-sizing: border-box; }
     input[type=range] { width: 100%; }
@@ -15,7 +16,7 @@
   </style>
 </head>
 <body>
-  <h1>📺 Video Age Badge</h1>
+  <h1><img src="icons/icon128.png" alt="">Video Age Badge</h1>
 
   <label for="language" data-i18n="language">Language</label>
   <select id="language"></select>

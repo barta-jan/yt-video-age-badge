@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Video Age Badge for YouTube",
-  "version": "0.3",
+  "version": "0.4",
   "description": "Unofficial, experimental add-on: shows a TV-style age badge in the player on YouTube videos older than a set age.",
   "permissions": ["storage"],
   "icons": {
