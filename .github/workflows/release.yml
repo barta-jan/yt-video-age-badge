@@ -1,9 +1,9 @@
 # Builds the extension ZIP and publishes a GitHub release
-# whenever a version tag such as v1.2.0 is pushed.
+# whenever a version tag such as v0.2 is pushed.
 #
 # To release a new version:
 #   1. bump "version" in manifest.json, commit and push
-#   2. git tag v1.2.0 && git push origin v1.2.0
+#   2. git tag v0.2 && git push origin v0.2
 
 name: Release
 
