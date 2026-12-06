@@ -1,0 +1,59 @@
+# Builds the extension ZIP and publishes a GitHub release
+# whenever a version tag such as v1.2.0 is pushed.
+#
+# To release a new version:
+#   1. bump "version" in manifest.json, commit and push
+#   2. git tag v1.2.0 && git push origin v1.2.0
+
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check that the tag matches manifest.json
+        run: |
+          MANIFEST_VERSION=$(jq -r .version manifest.json)
+          if [ "v$MANIFEST_VERSION" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match manifest.json version $MANIFEST_VERSION"
+            exit 1
+          fi
+
+      - name: Build ZIP
+        run: |
+          NAME=yt-video-age-badge
+          mkdir -p "build/$NAME/icons" dist
+          cp manifest.json content.js content.css i18n.js options.html options.js \
+             LICENSE README.md "build/$NAME/"
+          cp icons/icon16.png icons/icon48.png icons/icon128.png "build/$NAME/icons/"
+          (cd build && zip -r -X "../dist/$NAME.zip" "$NAME")
+          unzip -l "dist/$NAME.zip"
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          cat > notes.md <<EOF
+          > ⚠️ **Experimental, unofficial add-on. Use at your own risk.** Not affiliated with YouTube or Google.
+          > **Experimentální, neoficiální doplněk. Na vlastní nebezpečí.** Nemá nic společného s YouTube ani Googlem.
+
+          **EN:** Download \`yt-video-age-badge.zip\` below and follow the
+          [installation guide](https://github.com/${GITHUB_REPOSITORY}#installation).
+
+          **CZ:** Stáhni níže \`yt-video-age-badge.zip\` a postupuj podle
+          [návodu k instalaci](https://github.com/${GITHUB_REPOSITORY}#instalace).
+          EOF
+          gh release create "$GITHUB_REF_NAME" dist/yt-video-age-badge.zip \
+            --title "Video Age Badge for YouTube $VERSION" \
+            --notes-file notes.md \
+            --generate-notes

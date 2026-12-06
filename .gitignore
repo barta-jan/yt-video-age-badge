@@ -11,5 +11,3 @@ Thumbs.db
 *.crx
 *.pem
 
-# Release builds
-dist/
