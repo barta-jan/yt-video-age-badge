@@ -1,4 +1,13 @@
-# Video Age Badge for YouTube – Chrome extension
+# Video Age Badge for YouTube
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome-supported-2ea44f" alt="Chrome: supported">
+  <img src="https://img.shields.io/badge/Edge%20%C2%B7%20Brave%20%C2%B7%20Opera%20%C2%B7%20Vivaldi-should%20work-0969da" alt="Edge, Brave, Opera, Vivaldi: should work">
+  <img src="https://img.shields.io/badge/Firefox%20%C2%B7%20Safari-not%20supported-lightgrey" alt="Firefox, Safari: not supported">
+  <br>
+  <a href="https://github.com/barta-jan/yt-video-age-badge/releases/latest"><img src="https://img.shields.io/github/v/release/barta-jan/yt-video-age-badge?label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+</p>
 
 <p align="center">
   <img src="docs/screenshot-player-v2.png" alt="Age badge in the bottom-left corner of a video player: history icon with “2016 · 10 years ago” below" width="640">
@@ -55,11 +64,19 @@ year and age of the video below.
 
 The extension is in **English by default**; you can switch it to **Czech** in the settings.
 
+### Browser support
+| Browser | Status |
+|---|---|
+| Google Chrome | ✅ Supported |
+| Microsoft Edge, Brave, Opera, Vivaldi | 🟡 Should work – built on the same engine as Chrome, but not tested |
+| Firefox, Safari | ❌ Not supported |
+
 ### Installation
 1. Download **[yt-video-age-badge.zip](https://github.com/barta-jan/yt-video-age-badge/releases/latest/download/yt-video-age-badge.zip)**
    from the [latest release](https://github.com/barta-jan/yt-video-age-badge/releases/latest).
 2. Unzip it somewhere permanent (e.g. `C:\Extensions`). You get a `yt-video-age-badge` folder.
-3. In Chrome, open `chrome://extensions`.
+3. In Chrome, open `chrome://extensions`
+   (Edge: `edge://extensions`, Brave: `brave://extensions`, Opera: `opera://extensions`, Vivaldi: `vivaldi://extensions`).
 4. Turn on **Developer mode** in the top-right corner.
 5. Click **Load unpacked** and select the `yt-video-age-badge` folder (the one containing `manifest.json`).
 6. Open or reload YouTube.
@@ -102,11 +119,19 @@ hodin) a pod ní může být rok a stáří videa.
 
 Doplněk je **ve výchozím stavu anglicky**; na **češtinu** ho přepneš v nastavení.
 
+### Podpora prohlížečů
+| Prohlížeč | Stav |
+|---|---|
+| Google Chrome | ✅ Podporováno |
+| Microsoft Edge, Brave, Opera, Vivaldi | 🟡 Mělo by fungovat – stojí na stejném jádru jako Chrome, ale nezkoušeno |
+| Firefox, Safari | ❌ Nepodporováno |
+
 ### Instalace
 1. Stáhni **[yt-video-age-badge.zip](https://github.com/barta-jan/yt-video-age-badge/releases/latest/download/yt-video-age-badge.zip)**
    z [nejnovějšího vydání](https://github.com/barta-jan/yt-video-age-badge/releases/latest).
 2. Rozbal ho na trvalé místo (např. `C:\Doplnky`). Vznikne složka `yt-video-age-badge`.
-3. V Chrome otevři `chrome://extensions`.
+3. V Chrome otevři `chrome://extensions`
+   (Edge: `edge://extensions`, Brave: `brave://extensions`, Opera: `opera://extensions`, Vivaldi: `vivaldi://extensions`).
 4. Vpravo nahoře zapni **Režim pro vývojáře**.
 5. Klikni na **Načíst rozbalené** a vyber složku `yt-video-age-badge` (tu, ve které je `manifest.json`).
 6. Otevři nebo obnov YouTube.
