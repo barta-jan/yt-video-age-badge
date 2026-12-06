@@ -56,11 +56,22 @@ year and age of the video below.
 The extension is in **English by default**; you can switch it to **Czech** in the settings.
 
 ### Installation
-1. Unzip the archive into a folder (e.g. `C:\Extensions\video-age-badge`).
-2. In Chrome, open `chrome://extensions`.
-3. Turn on **Developer mode** in the top-right corner.
-4. Click **Load unpacked** and select that folder (the one containing `manifest.json`).
-5. Open or reload YouTube.
+1. Download **[yt-video-age-badge.zip](https://github.com/barta-jan/yt-video-age-badge/releases/latest/download/yt-video-age-badge.zip)**
+   from the [latest release](https://github.com/barta-jan/yt-video-age-badge/releases/latest).
+2. Unzip it somewhere permanent (e.g. `C:\Extensions`). You get a `yt-video-age-badge` folder.
+3. In Chrome, open `chrome://extensions`.
+4. Turn on **Developer mode** in the top-right corner.
+5. Click **Load unpacked** and select the `yt-video-age-badge` folder (the one containing `manifest.json`).
+6. Open or reload YouTube.
+
+Keep the folder where it is: Chrome loads the extension from it every time it starts.
+
+### Updating
+1. Download the ZIP from the [latest release](https://github.com/barta-jan/yt-video-age-badge/releases/latest) again.
+2. Overwrite the files in the **same** folder as before.
+3. In `chrome://extensions`, click **Reload** (↻) on the extension.
+
+Keeping the same folder also keeps your settings.
 
 ### Settings
 Click the extension icon in the toolbar. You can set:
@@ -92,11 +103,22 @@ hodin) a pod ní může být rok a stáří videa.
 Doplněk je **ve výchozím stavu anglicky**; na **češtinu** ho přepneš v nastavení.
 
 ### Instalace
-1. Rozbal ZIP do složky (např. `C:\Doplnky\video-age-badge`).
-2. V Chrome otevři `chrome://extensions`.
-3. Vpravo nahoře zapni **Režim pro vývojáře**.
-4. Klikni na **Načíst rozbalené** a vyber tuto složku (tu, ve které je `manifest.json`).
-5. Otevři nebo obnov YouTube.
+1. Stáhni **[yt-video-age-badge.zip](https://github.com/barta-jan/yt-video-age-badge/releases/latest/download/yt-video-age-badge.zip)**
+   z [nejnovějšího vydání](https://github.com/barta-jan/yt-video-age-badge/releases/latest).
+2. Rozbal ho na trvalé místo (např. `C:\Doplnky`). Vznikne složka `yt-video-age-badge`.
+3. V Chrome otevři `chrome://extensions`.
+4. Vpravo nahoře zapni **Režim pro vývojáře**.
+5. Klikni na **Načíst rozbalené** a vyber složku `yt-video-age-badge` (tu, ve které je `manifest.json`).
+6. Otevři nebo obnov YouTube.
+
+Složku pak nemaž ani nepřesouvej, Chrome z ní doplněk načítá při každém spuštění.
+
+### Aktualizace
+1. Znovu stáhni ZIP z [nejnovějšího vydání](https://github.com/barta-jan/yt-video-age-badge/releases/latest).
+2. Přepiš jím soubory ve **stejné** složce jako předtím.
+3. V `chrome://extensions` u doplňku klikni na **Obnovit** (↻).
+
+Když zůstaneš u stejné složky, zůstane ti i nastavení.
 
 ### Nastavení
 Klikni na ikonu doplňku v liště. Nastavit jde:
