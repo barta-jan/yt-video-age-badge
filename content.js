@@ -7,7 +7,7 @@
   const DEFAULTS = {
     language: I18N.DEFAULT_LANGUAGE, // en | cs
     thresholdYears: 1,     // how many years old a video must be to count as "archive"
-    position: 'top-right', // top-left | top-right | bottom-left | bottom-right
+    position: 'bottom-left', // top-left | top-right | bottom-left | bottom-right
     opacity: 0.8,          // badge opacity
     showDetail: true       // show year and age below the badge
   };

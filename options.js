@@ -3,7 +3,7 @@ const I18N = globalThis.YTA_I18N;
 const DEFAULTS = {
   language: I18N.DEFAULT_LANGUAGE,
   thresholdYears: 1,
-  position: 'top-right',
+  position: 'bottom-left',
   opacity: 0.8,
   showDetail: true
 };

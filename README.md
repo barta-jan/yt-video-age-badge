@@ -1,7 +1,7 @@
 # Video Age Badge for YouTube – Chrome extension
 
 <p align="center">
-  <img src="docs/screenshot-player.png" alt="Age badge in the top-right corner of a video player: history icon with “2016 · 10 years ago” below" width="640">
+  <img src="docs/screenshot-player.png" alt="Age badge in the bottom-left corner of a video player: history icon with “2016 · 10 years ago” below" width="640">
   &nbsp;
   <img src="docs/screenshot-settings.png" alt="Extension settings: language, age threshold, badge position, visibility, show year and age" width="190">
 </p>
@@ -49,7 +49,7 @@
 
 ### What it does
 When you play a YouTube video older than a set age (default: 1 year), a semi-transparent
-TV-style **age badge** appears in the corner of the player, much like a TV station logo.
+TV-style **age badge** appears in the bottom-left corner of the player (configurable), much like a TV station logo.
 It shows a "history" icon (a counter-clockwise arrow around a clock) and can show the
 year and age of the video below.
 
@@ -66,7 +66,7 @@ The extension is in **English by default**; you can switch it to **Czech** in th
 Click the extension icon in the toolbar. You can set:
 - the language (English / Čeština),
 - the minimum age (in years) at which the badge appears,
-- the position (any of the four corners),
+- the position (any of the four corners; default: bottom left),
 - the visibility (opacity),
 - whether the year and age of the video are shown below the badge.
 
@@ -85,7 +85,7 @@ Click the extension icon in the toolbar. You can set:
 
 ### O čem to je
 Když na YouTube pustíš video starší než nastavená doba (výchozí 1 rok), zobrazí se
-v rohu přehrávače poloprůhledný **štítek se stářím videa**, podobně jako logo televizní
+v levém dolním rohu přehrávače (dá se změnit) poloprůhledný **štítek se stářím videa**, podobně jako logo televizní
 stanice. Je na něm ikona „historie“ (šipka proti směru hodinových ručiček kolem
 hodin) a pod ní může být rok a stáří videa.
 
@@ -102,7 +102,7 @@ Doplněk je **ve výchozím stavu anglicky**; na **češtinu** ho přepneš v na
 Klikni na ikonu doplňku v liště. Nastavit jde:
 - jazyk (English / Čeština),
 - od kolika let se logo zobrazí,
-- umístění (čtyři rohy),
+- umístění (čtyři rohy; výchozí vlevo dole),
 - viditelnost (průhlednost),
 - jestli se má pod logem ukazovat rok a stáří videa.
 
