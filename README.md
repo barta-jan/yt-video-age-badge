@@ -1,5 +1,14 @@
 # Video Age Badge for YouTube – Chrome extension
 
+<p align="center">
+  <img src="docs/screenshot-player.png" alt="Age badge in the top-right corner of a video player: history icon with “2016 · 10 years ago” below" width="640">
+  &nbsp;
+  <img src="docs/screenshot-settings.png" alt="Extension settings: language, age threshold, badge position, visibility, show year and age" width="190">
+</p>
+<p align="center"><sub>
+  Illustrative mockup, not a real YouTube screenshot. / Ilustrační náhled, nejde o skutečný snímek z YouTube.
+</sub></p>
+
 > ## ⚠️ Disclaimer / Upozornění
 >
 > **EN:** This is an **experimental hobby project**, provided **"as is", without any
