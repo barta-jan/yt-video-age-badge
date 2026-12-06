@@ -41,7 +41,8 @@
 ### What it does
 When you play a YouTube video older than a set age (default: 1 year), a semi-transparent
 TV-style **age badge** appears in the corner of the player, much like a TV station logo.
-It reads **OLD** (in Czech **STARÉ**) and can show the year and age of the video below.
+It shows a "history" icon (a counter-clockwise arrow around a clock) and can show the
+year and age of the video below.
 
 The extension is in **English by default**; you can switch it to **Czech** in the settings.
 
@@ -76,7 +77,8 @@ Click the extension icon in the toolbar. You can set:
 ### O čem to je
 Když na YouTube pustíš video starší než nastavená doba (výchozí 1 rok), zobrazí se
 v rohu přehrávače poloprůhledný **štítek se stářím videa**, podobně jako logo televizní
-stanice. Je na něm nápis **OLD** (česky **STARÉ**) a pod ním může být rok a stáří videa.
+stanice. Je na něm ikona „historie“ (šipka proti směru hodinových ručiček kolem
+hodin) a pod ní může být rok a stáří videa.
 
 Doplněk je **ve výchozím stavu anglicky**; na **češtinu** ho přepneš v nastavení.
 

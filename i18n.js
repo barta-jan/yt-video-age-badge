@@ -5,7 +5,6 @@
 
   const STRINGS = {
     en: {
-      badge: 'OLD',
       dateLocale: 'en-GB',
       ageUnderYear: 'less than a year ago',
       ageOneYear: 'a year ago',
@@ -27,7 +26,6 @@
       disclaimer: 'Experimental, unofficial add-on. Use at your own risk. Not affiliated with YouTube or Google.'
     },
     cs: {
-      badge: 'STARÉ',
       dateLocale: 'cs-CZ',
       ageUnderYear: 'méně než rok',
       ageOneYear: 'před rokem',

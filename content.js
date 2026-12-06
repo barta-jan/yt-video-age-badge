@@ -97,6 +97,29 @@
 
   // ---------- rendering ----------
 
+  // "History" icon: a counter-clockwise arrow around clock hands.
+  function createHistoryIcon() {
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2.2');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    for (const d of [
+      'M3.5 12a8.5 8.5 0 1 0 2.49-6.01', // arc, counter-clockwise
+      'M6 2.5V6h3.5',                     // arrowhead
+      'M12 7.5V12l3 2'                    // clock hands
+    ]) {
+      const path = document.createElementNS(NS, 'path');
+      path.setAttribute('d', d);
+      svg.appendChild(path);
+    }
+    return svg;
+  }
+
   function removeBadge() {
     document.getElementById(BADGE_ID)?.remove();
   }
@@ -108,10 +131,10 @@
     badge.className = `yt-archiv-${settings.position}`;
     badge.style.opacity = settings.opacity;
 
-    const title = document.createElement('div');
-    title.className = 'yt-archiv-title';
-    title.textContent = t().badge;
-    badge.appendChild(title);
+    const icon = document.createElement('div');
+    icon.className = 'yt-archiv-icon';
+    icon.appendChild(createHistoryIcon());
+    badge.appendChild(icon);
 
     if (settings.showDetail) {
       const detail = document.createElement('div');
